@@ -8,4 +8,8 @@ setep 2
 -setelah di auth, bisa langsung di migrate menggunakan terminal
 - setelah di migrate bisa langsung di jalankan menggunakan terminal dengan peintah: php artisan serve.
 
+Tambahan:
+untuk masuk ke dalam dashboard bisa signup terlebih dahulu, tanpa harus melakukan verifikasi.
+setelah signup bisa langsung login.
+
 
