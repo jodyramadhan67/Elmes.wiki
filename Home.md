@@ -5,7 +5,7 @@ step 1
 -setelah selesai  authentifikasi terlebih dahulu.
 
 setep 2
--setelah di auth, bisa langsung di migrate
-- setelah di migrate bisa langsung di jalankan dengan peintah: php artisan serve.
+-setelah di auth, bisa langsung di migrate menggunakan terminal
+- setelah di migrate bisa langsung di jalankan menggunakan terminal dengan peintah: php artisan serve.
 
 
