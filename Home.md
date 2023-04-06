@@ -1,0 +1,11 @@
+step 1
+-Instalasi framework laravel versi 8 menggunakan terminal / Powershell
+-untuk php versionnya juga harus versi 8
+-setelah instalasi selesai, buat db di sql workbench sesuai dengan nama projek yang di buat
+-setelah selesai  authentifikasi terlebih dahulu.
+
+setep 2
+-setelah di auth, bisa langsung di migrate
+- setelah di migrate bisa langsung di jalankan dengan peintah: php artisan serve.
+
+
